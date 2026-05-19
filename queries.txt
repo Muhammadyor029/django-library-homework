@@ -1,0 +1,5 @@
+barcha kitoblar book objects all qimmatlari filter price gt 50000 yili filter published year gt 2020 ozb muallif filter country ozbekiston
+muallifni kitobi filter author first name abdulla nashriyotniki filter publisher name sharq biografiya author objects first profile biography
+ism profile objects first author first name roman kitoblar filter categories name roman kitobni janri book objects first categories all
+janr qoshsh categories add new_cat ochirish categories remove new_cat related name bn author books all va member borrows all deb olinadi
+qaytarilmagan borrow filter return date isnull true eng qimmat book order by price first sana annotate count books bn chiqadi

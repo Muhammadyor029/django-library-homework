@@ -1,0 +1,5 @@
+onetoone bitta narsaga bitta misol pasport foreignkey kopga bitta yani muallifni kop kitobi manytomany kopga kop kitobni kop janri
+cascade o'shsa hamma narsa ochib ketadi protect ochirishga ruxsat bermid xavfsizlik uchun kereg bular bazada
+setnull bosa null true shart chunki u ochsa joyi bosh qoladi setdefault bosa boshqa standart qiymatga otadi masalan id birga
+donothing vapshe xavfli baza buzilib ketadi mantiqsiz qb qoladi related_name teskari qidiruv reverse lookup uchun kereg ishlashga
+reverse lookup bu ozi boglanmagan modeldan turib narsalarni chaqirish yani muallifdan kitoblarni olsh author books all deb

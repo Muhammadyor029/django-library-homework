@@ -1,0 +1,4 @@
+=1 tajriba nashriyotni ochirb korganimda hamma kitoblari ochib ketmadi faqat publisher maydoni bosh yani null bop qoldi ishadi
+2 tajriba kitobi bor muallifni ochirmoqchi boldim xato berdi protectederror chiqdi ochirishga vapshe qoymadi daxshat himoya qildi
+3 tajriba bitta kitobni ochirudim unga tegishli hamma ijara yozuvlari ham cascade bgani uchin avtomat ochib ketdi bazadan yoqoldi
+4 tajriba defaultlibrary ochirilganda hamma borrow yozuvlari havoda qomedan default bolgan birinchi id dagi filialga otib qoldi
